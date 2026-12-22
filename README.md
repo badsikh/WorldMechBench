@@ -10,4 +10,4 @@ WorldMechBench tests whether video world models preserve object properties and f
 
 ## Offline use
 
-[Download the complete website and materials](https://github.com/badsikh/WorldMechBench/releases/download/v1.0.0/WorldMechBench-public.zip) from the [project release](https://github.com/badsikh/WorldMechBench/releases/tag/v1.0.0). Extract the ZIP and open `index.html` in a browser. The package includes the site source, paper, prompts, videos, measurements and scores. Some videos are compressed viewing copies. All scores refer to the original model outputs.
+[Download the complete website and materials](https://github.com/badsikh/WorldMechBench/releases/latest/download/WorldMechBench-public.zip) from the [project release](https://github.com/badsikh/WorldMechBench/releases/latest). Extract the ZIP and open `index.html` in a browser. The package includes the site source, paper, prompts, videos, measurements and scores.
