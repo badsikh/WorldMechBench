@@ -1,0 +1,40 @@
+name: Publish WorldMechBench
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/static.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Fetch and verify the public site
+        run: |
+          curl -fsSL --retry 3 -o site.zip https://github.com/badsikh/WorldMechBench/releases/download/v1.0.0/WorldMechBench-public.zip
+          echo 'f98bb1928e085c68847c563b02f3f14cf8d823a01ae02ce5c8f172c2e4a1c6d1  site.zip' | sha256sum -c -
+          unzip -q site.zip -d site
+          test -s site/index.html
+          test -s site/assets/WorldMechBench.pdf
+          test ! -e site/materials/supplement.pdf
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
