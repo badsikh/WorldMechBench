@@ -25,11 +25,12 @@ jobs:
     steps:
       - name: Fetch and verify the public site
         run: |
-          curl -fsSL --retry 3 -o site.zip https://github.com/badsikh/WorldMechBench/releases/download/v1.0.1/WorldMechBench-public.zip
-          echo '0f491911736ac6b29d3d1c090f6379da7bf3b41f236140a096238a4a0dcc90d6  site.zip' | sha256sum -c -
+          curl -fsSL --retry 3 -o site.zip https://github.com/badsikh/WorldMechBench/releases/download/v1.1.0/WorldMechBench-public.zip
+          echo 'e5313666863b9b5d6386a2dd42722c65f65e151098e4ada53d4a7b19e5bcbdb6  site.zip' | sha256sum -c -
           unzip -q site.zip -d site
           test -s site/index.html
           test -s site/assets/WorldMechBench.pdf
+          test -s site/assets/WorldMechBench.mp4
           test ! -e site/materials/supplement.pdf
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
