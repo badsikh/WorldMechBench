@@ -4,7 +4,7 @@
 
 Yubo Tang¹, Wen-Jie Shu², Xinjun Wu³, Jiafei Wu¹, Zhe Liu¹, Xiaogang Xu¹
 
-¹ Zhejiang University · ² MolarData · ³ MolarData Intelligence
+¹ Zhejiang University · ² ZODA · ³ MolarData
 
 [Project page](https://badsikh.github.io/WorldMechBench/) · [中文](https://badsikh.github.io/WorldMechBench/?lang=zh) · [Project video](https://badsikh.github.io/WorldMechBench/#video) · [Paper](https://badsikh.github.io/WorldMechBench/assets/WorldMechBench.pdf) · [Video explorer](https://badsikh.github.io/WorldMechBench/#videos) · [Results](https://badsikh.github.io/WorldMechBench/#results) · [Data](https://badsikh.github.io/WorldMechBench/materials/)
 
